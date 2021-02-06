@@ -1,1 +1,1 @@
-Welcome to the MetricsCOSEWIC wiki!
+Overview of Package purpose and evolution (intro from report)
