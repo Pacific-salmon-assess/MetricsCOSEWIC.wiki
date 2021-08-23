@@ -16,7 +16,7 @@ Our package development built on previous code implementations of [WSP status me
 The *WSPMetrics* package adapted the WSP metrics code from Holt and Ogden (2013) into a stand-alone package, and implemented 2 major changes:
 
 * include wrapper functions that process a batch of data sets with a single function call and produce compact output summaries 
-* migrate Bayesian estimation for the PoD metric to JAGS ([Plummer 2003](https://www.r-project.org/conferences/DSC-2003/Proceedings/Plummer.pdf)) using the rjags package [Plummer 2019](https://cran.r-project.org/web/packages/rjags/rjags.pdf)) .
+* migrate Bayesian estimation for the PoD metric to JAGS ([Plummer 2003](https://www.r-project.org/conferences/DSC-2003/Proceedings/Plummer.pdf)) using the rjags package ([Plummer 2019](https://cran.r-project.org/web/packages/rjags/rjags.pdf)).
 
 
 This report documents 3 additional steps in this evolution:
