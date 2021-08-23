@@ -3,7 +3,7 @@
 * Need to scale the data to work with default priors
 * Smoothing and log-transform options
 * Missing data: currently requires at least half the years in a time window (discussions)
-* True zeroes:  user-specified replacement OR Perry et al. (2021) approach
+* True zeroes:  user-specified replacement infilling approach form [Perry et al. (2021)](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0245941).
 
 ## Calculation Steps
 
@@ -16,7 +16,7 @@
 
 ## More Info
 
-Progress report at https://drive.google.com/drive/folders/1y1d0TF8v2kWWbHXkTaK0mb3BQjUc7xrZ?usp=sharing 
+* [Progress report](https://drive.google.com/drive/folders/1y1d0TF8v2kWWbHXkTaK0mb3BQjUc7xrZ?usp=sharing )
 
 
 
