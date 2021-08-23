@@ -19,12 +19,8 @@ The *WSPMetrics* package adapted the WSP metrics code from Holt and Ogden (2013)
 * migrate Bayesian estimation for the PoD metric to JAGS ([Plummer 2003](https://www.r-project.org/conferences/DSC-2003/Proceedings/Plummer.pdf)) using the rjags package ([Plummer 2019](https://cran.r-project.org/web/packages/rjags/rjags.pdf)).
 
 
-This report documents 3 additional steps in this evolution:
+This *MetricsCOSEWIC* package implements 3 additional steps in this evolution:
 
 * build a stand-alone version of the metrics package that is specifically customized for COSEWIC criteria and status assessment processes (e.g. function arguments, default settings, input options, and outputs), and can further evolve independently of the *WSPMetrics* package.
 * develop additional options for the Bayesian estimates of the *Percent Change* and *Probability of Decline* metrics, and compare their performance using test data. 
 * test the package functions on non-salmon data to demonstrate its applicability for other COSEWIC species subcommittes. Sample data sets include rockfish (*Sebastes*) and swallows (*Hirundinidae*).
-
-
-
-## Overview of Wiki Pages
