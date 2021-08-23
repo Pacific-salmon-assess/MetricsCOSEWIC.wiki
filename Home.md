@@ -11,12 +11,12 @@ Status assessments by the COSEWIC use a standard set of metrics to improve consi
 
 Our package development built on previous code implementations of [WSP status metrics](https://github.com/Pacific-salmon-assess/WSP-Metrics-Pkg).
 
-[Holt and Ogden (2013)](https://waves-vagues.dfo-mpo.gc.ca/Library/351191.pdf) developed a software program for automating the WSP metric calculations. This software package was built in the R statistical computing language using the PBSModelling package ([Schnute et al. (2019) ](https://cran.r-project.org/web/packages/PBSmodelling/PBSmodelling.pdf))for the graphical user interface (front-end for Tcl/Tk) and used the Metropolis MCMC algorithm for Bayesian estimates of the Probability of Decline (PoD) Metric.
+[Holt and Ogden (2013)](https://waves-vagues.dfo-mpo.gc.ca/Library/351191.pdf) developed a software program for automating the WSP metric calculations. This software package was built in the R statistical computing language using the PBSModelling package ([Schnute et al. 2019 ](https://cran.r-project.org/web/packages/PBSmodelling/PBSmodelling.pdf))for the graphical user interface (front-end for Tcl/Tk) and used the Metropolis MCMC algorithm for Bayesian estimates of the Probability of Decline (PoD) Metric.
 
 The *WSPMetrics* package adapted the WSP metrics code from Holt and Ogden (2013) into a stand-alone package, and implemented 2 major changes:
 
 * include wrapper functions that process a batch of data sets with a single function call and produce compact output summaries 
-* migrate Bayesian estimation for the PoD metric to JAGS ([Plummer (2003)](https://www.r-project.org/conferences/DSC-2003/Proceedings/Plummer.pdf)) using the rjags package [Plummer (2019)](https://cran.r-project.org/web/packages/rjags/rjags.pdf)) .
+* migrate Bayesian estimation for the PoD metric to JAGS ([Plummer 2003](https://www.r-project.org/conferences/DSC-2003/Proceedings/Plummer.pdf)) using the rjags package [Plummer 2019](https://cran.r-project.org/web/packages/rjags/rjags.pdf)) .
 
 
 This report documents 3 additional steps in this evolution:
