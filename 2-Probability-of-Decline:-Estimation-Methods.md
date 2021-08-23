@@ -1,18 +1,18 @@
 ## Data Prep
 
-Need to scale the data to work with default priors
-Smoothing and log-transform options
-Missing data: currently requires at least half the years in a time window (discussions)
-True zeroes:  user-specified replacement OR Perry et al. (2021) approach
+* Need to scale the data to work with default priors
+* Smoothing and log-transform options
+* Missing data: currently requires at least half the years in a time window (discussions)
+* True zeroes:  user-specified replacement OR Perry et al. (2021) approach
 
 ## Calculation Steps
 
-3 options to calculate slope for linear trend lines
-Simple deterministic regression, built around .lm.fit()
-MCMC built around jags()  with a built-in model file (slide at the end), or the option for using a custom model file
-MCMC built around precompiled STAN implementation using stan_lm() from the rstanarm package 
-Calculate Percent Change from slope
-Calculate Probability of Decline from posterior distribution of Percent Change
+* 3 options to calculate slope for linear trend lines
+* Simple deterministic regression, built around .lm.fit()
+* MCMC built around jags() form the [rjags [ackage](https://cran.r-project.org/web/packages/rjags/rjags.pdf)  with a [built-in model file](https://github.com/SOLV-Code/MetricsCOSEWIC/blob/main/R/Module_Trend_JAGS.R), or the option for using a custom model file
+* MCMC built around precompiled STAN implementation using [stan_lm()](https://mc-stan.org/rstanarm/reference/stan_lm.html0 from the [rstanarm package](https://mc-stan.org/rstanarm/index.html).
+* Calculate Percent Change from slope
+* Calculate Probability of Decline from posterior distribution of Percent Change
 
 ## More Info
 
