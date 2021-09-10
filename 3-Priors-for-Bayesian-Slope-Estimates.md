@@ -26,7 +26,7 @@ working, but need to sort out robust setting of priors (especially tau values fo
 0.000000000010 	  | 316,227.77
 0.000000000001 	  | 1,000,000.00
 
-#Proposed Rule
+# Proposed Rule
 
 (testing still to be done, starting with the def'n below)
 
